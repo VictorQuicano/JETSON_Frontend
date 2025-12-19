@@ -46,7 +46,7 @@ const Sensors = () => {
   const connectWebSocket = () => {
     try {
       setConnectionStatus("Conectando...");
-      wsRef.current = new WebSocket("ws://34.39.209.29:8000//ws/dashboard");
+      wsRef.current = new WebSocket("ws://34.39.209.29:8000/ws/dashboard");
 
       wsRef.current.onopen = () => {
         console.log("WebSocket conectado");

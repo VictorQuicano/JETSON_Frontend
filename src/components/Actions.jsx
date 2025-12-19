@@ -124,7 +124,7 @@ export default function RobotActions() {
   };
 
   useEffect(() => {
-    const ws = new WebSocket("ws://34.39.209.29:8000//ws/robot");
+    const ws = new WebSocket("ws://34.39.209.29:8000/ws/robot");
 
     ws.onopen = () => {
       setConnected(true);
